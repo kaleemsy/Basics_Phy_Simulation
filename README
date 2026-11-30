@@ -1,0 +1,27 @@
+Experimental I–V Characteristics Analysis
+Project Overview
+This project analyzes experimental current-voltage (I–V) data using Python. It demonstrates data handling, visualization, and exponential curve fitting.
+Objectives
+Import and process experimental data.
+Analyze voltage and current relationships.
+Visualize experimental I–V characteristics.
+
+Tools and Libraries
+Python
+NumPy
+Pandas
+Matplotlib
+
+Project Structure
+data/: Experimental data
+notebooks/: Jupyter analysis
+src/: Python script
+graphs/: Generated plots
+
+How to Run
+Install dependencies using pip install -r requirements.txt.
+Run src/IV_graph.py.
+Open notebooks/IV_Analysis.ipynb for detailed analysis.
+
+Results
+Experimental I–V characteristics and exponential fitting are presented in the generated graphs.
